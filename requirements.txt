@@ -1,0 +1,21 @@
+numpy
+pandas
+fastapi
+uvicorn
+pytest
+
+# Deep learning + NLP (optional)
+torch
+transformers>=4.40
+datasets
+
+# LLM app on NVIDIA NIM (optional)
+langchain-core
+langchain-nvidia-ai-endpoints
+
+# AI vs AI commanders (optional)
+anthropic
+openai
+
+# GPU analytics (optional, NVIDIA GPU + CUDA 12):
+#   pip install --extra-index-url=https://pypi.nvidia.com cudf-cu12
